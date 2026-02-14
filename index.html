@@ -1,0 +1,115 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Profile</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="profile-container">
+        <div class="theme-toggle-container">
+            <button id="themeToggle" class="theme-toggle" aria-label="Toggle dark mode">
+                <span class="theme-icon">🌙</span>
+            </button>
+            <span class="theme-label">Dark Mode</span>
+        </div>
+
+        <div class="profile-header">
+            <img src="/Users/ydrickasuelo/Documents/Codingz/GDSC CODE/Dalmore.jpeg" alt="Profile Picture" class="profile-img">
+            <h1>Ydrick Asuelo</h1>
+            <p class="tagline">BS Computer Science - Student</p>
+        </div>
+
+        <nav class="tab-navigation">
+            <button class="tab-btn active" data-tab="about">About Me</button>
+            <button class="tab-btn" data-tab="hobbies">My Hobbies</button>
+            <button class="tab-btn" data-tab="setup">My Setup</button>
+            <button class="tab-btn secret-btn" id="secretBtn" title="Click me... maybe">🔮</button>
+        </nav>
+
+        <div class="tab-content-wrapper">
+            <section class="tab-content active" data-tab="about">
+                <h2>About Me</h2>
+                <p>Hello, I am Ydrick Asuelo a Computer Science Student at Xavier University. I love sir Jordan.</p>
+                
+                <h3>My Personality & Interests</h3>
+                <ul>
+                    <li><strong>Dream Job:</strong> Software Developer</li>
+                    <li><strong>Favorite Games:</strong> Clash of Clans, It takes two, NBA2k</li>
+                    <li><strong>Pets:</strong> Golden Retriever named Dalmore, Brown Labrador Retriever named Chivas, Ball python without a name</li>
+                    <li><strong>Hobbies:</strong> Sleeping, Basketball, Video Games, Pets<li>
+                    <li><strong>Personality:</strong> Okay</li>
+                </ul>
+            </section>
+
+            <section class="tab-content" data-tab="hobbies">
+                <h2>My Hobbies</h2>
+                <div class="hobby-grid">
+                    <div class="hobby-card">
+                        <h3>🛌 Sleeping</h3>
+                        <p>I love  sleeping a lot. Currently awake but will sleep later.</p>
+                    </div>
+                    <div class="hobby-card">
+                        <h3>🏀 Basketball</h3>
+                        <p>I enjoy playing basketball with friends. My favorite player is the late Kobe Bryant.</p>
+                    </div>
+                    <div class="hobby-card">
+                        <h3>🎮 Video Games</h3>
+                        <p>I used to love playing video games, but when I got to college it died down a bit.</p>
+                    </div>
+                    <div class="hobby-card">
+                        <h3>🐕 Pets</h3>
+                        <p>I love walking the dogs as they get excited. I also enjoy bathing them.</p>
+                    </div>
+                </div>
+            </section>
+
+            <section class="tab-content" data-tab="setup">
+                <h2>My Development Setup</h2>
+                <div class="setup-list">
+                    <div class="setup-item">
+                        <h3>⚙️ Languages & Frameworks</h3>
+                        <ul>
+                            <li>JavaScript</li>
+                            <li>React & Vue.js</li>
+                            <li>Node.js & Express</li>
+                        </ul>
+                    </div>
+                    <div class="setup-item">
+                        <h3>🛠️ Tools & Editors</h3>
+                        <ul>
+                            <li>VS Code</li>
+                            <li>Git & GitHub</li>
+                            <li>Docker</li>
+                            <li>Figma</li>
+                        </ul>
+                    </div>
+                    <div class="setup-item">
+                        <h3>💾 Databases</h3>
+                        <ul>
+                            <li>MySQL</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+        </div>
+
+        <div class="socials">
+            <a href="https://github.com/YdrickAsuelo" target="_blank">GitHub</a>
+            <a href="https://www.instagram.com/asueloydrick/" target="_blank">Instagram</a>
+        </div>
+    </div>
+
+    <div class="modal hidden" id="easterEggModal">
+        <div class="modal-content">
+            <button class="modal-close" id="closeModal">&times;</button>
+            <h2>You Found the Secret!</h2>
+            <p id="easterEggMessage">Loading something fun...</p>
+            <button id="randomizeBtn" class="easter-btn">🎵 Open the Surprise</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
